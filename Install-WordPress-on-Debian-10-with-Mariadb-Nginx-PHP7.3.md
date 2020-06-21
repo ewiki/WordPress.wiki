@@ -154,8 +154,11 @@ sudo systemctl stop nginx
 网站nginx配置
 ```
 sudo vim /etc/nginx/sites-available/wdpress.conf
-
-[nginx配置文件参考] https://github.com/ewiki/WordPress/blob/master/nginx%20config
+```
+nginx配置文件参考 
+```
+https://github.com/ewiki/WordPress/blob/master/nginxconfig
+```
 ```
 激活网站
 ```
